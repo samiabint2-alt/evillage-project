@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmer Profile | E-Village</title>
+    <style>
+        :root {
+            --farmer-green: #27ae60;
+            --farmer-dark: #1e8449;
+            --bg: #f0f4f1;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            margin: 0;
+            color: #333;
+        }
+
+        /* Profile Header Header */
+        .profile-header {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1400&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 250px;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            padding-bottom: 50px;
+        }
+
+        .farmer-info-main {
+            text-align: center;
+            color: white;
+        }
+
+        .farmer-avatar {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 5px solid white;
+            object-fit: cover;
+            background: white;
+            margin-bottom: 10px;
+        }
+
+        /* Layout Container */
+        .container {
+            max-width: 1000px;
+            margin: -40px auto 40px;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .sidebar h3 {
+            border-bottom: 2px solid var(--farmer-green);
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+
+        /* Credentials List */
+        .details-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .details-list li {
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+
+        .details-list label {
+            display: block;
+            color: #888;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 11px;
+        }
+
+        /* Main Content Stats */
+        .bio-section h2 { margin-top: 0; color: var(--farmer-dark); }
+
+        .badges {
+            display: flex;
+            gap: 10px;
+            margin: 15px 0;
+        }
+
+        .badge {
+            background: #e8f5e9;
+            color: var(--farmer-dark);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .action-btns {
+            margin-top: 25px;
+            display: flex;
+            gap: 10px;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            text-align: center;
+            flex: 1;
+        }
+
+        .btn-green { background: var(--farmer-green); color: white; }
+        .btn-outline { border: 2px solid var(--farmer-green); color: var(--farmer-green); }
+
+        @media (max-width: 768px) {
+            .container { grid-template-columns: 1fr; }
+            .profile-header { height: 200px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-header">
+        <div class="farmer-info-main">
+            <img src="https://via.placeholder.com/150?text=Farmer+Abdul" alt="Farmer" class="farmer-avatar">
+            <h1 style="margin: 0;">Farmer Abdul</h1>
+            <p style="margin: 5px 0; opacity: 0.9;">Bogura, Bangladesh</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <aside class="sidebar">
+            <div class="card">
+                <h3>Trust & Verification</h3>
+                <ul class="details-list">
+                    <li><label>Farmer ID</label> farmer01</li>
+                    <li><label>Member Since</label> March 2024</li>
+                    <li><label>Identity Status</label> ✅ Verified Citizen</li>
+                    <li><label>Land Size</label> 4.5 Acres</li>
+                </ul>
+                <div class="action-btns">
+                    <a href="admin.php" class="btn btn-green">Go to Dashboard</a>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="card">
+                <div class="bio-section">
+                    <h2>About My Farm</h2>
+                    <div class="badges">
+                        <span class="badge">100% Organic</span>
+                        <span class="badge">Pesticide Free</span>
+                        <span class="badge">Top Rated</span>
+                    </div>
+                    <p>I have been farming in the Bogura region for over 20 years. I specialize in organic green papayas, long brinjals, and various seasonal gourds. My goal is to bring fresh, chemical-free vegetables directly from my village fields to your city kitchen through E-Village.</p>
+                </div>
+
+                <div style="margin-top: 30px; border-top: 1px solid #eee; padding-top: 20px;">
+                    <h3>Performance Overview</h3>
+                    <div style="display: flex; justify-content: space-around; text-align: center;">
+                        <div>
+                            <span style="display: block; font-size: 24px; font-weight: bold; color: var(--farmer-green);">4.9</span>
+                            <span style="font-size: 12px; color: #888;">Avg. Rating</span>
+                        </div>
+                        <div>
+                            <span style="display: block; font-size: 24px; font-weight: bold; color: var(--farmer-green);">1.2k</span>
+                            <span style="font-size: 12px; color: #888;">Items Sold</span>
+                        </div>
+                        <div>
+                            <span style="display: block; font-size: 24px; font-weight: bold; color: var(--farmer-green);">98%</span>
+                            <span style="font-size: 12px; color: #888;">On-time Delivery</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="action-btns">
+                    <a href="login.html" class="btn btn-outline">Logout Account</a>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
